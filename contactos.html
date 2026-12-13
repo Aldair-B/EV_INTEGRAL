@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contactos - Patitas Felices</title>
+    
+        <link rel="shortcut icon" href="img/gatocontactos.png" type="image/x-icon">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+   
+    <!-- barra de Navegacion-->
+
+  <div class="container-fluid">
+    <nav class="navbar navbar-expand-lg p-2 rounded-bottom-5 " data-bs-theme="dark" >
+        <div class="container-fluid">
+            <a class="navbar-brand" href="index.html">
+                <img src="img/logopatitas.png" alt="logo" width="150">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav me-auto mb-2  mb-lg-0">
+                <li class="nav-item ">
+                <a class="nav-link text-uppercase  fw-light "  href="index.html" ><i class="bi bi-house-door-fill"></i> Inicio</a>
+                </li>
+                <li class="nav-item ">
+                <a class="nav-link text-uppercase fw-light" href="nosotros.html"><i class="bi bi-people-fill"></i> Nosotros</a>
+                </li>
+                <li class="nav-item ">
+                <a class="nav-link text-uppercase fw-light" href="blog.html"><i class="bi bi-balloon-fill"></i> Blog</a>
+                </li>
+                <li class="nav-item ">
+                <a class="nav-link text-uppercase fw-light" href="tienda.html"><i class="bi bi-bag-plus-fill"></i>  Tienda</a>
+                </li>
+                <li class="nav-item ">
+                <a class="nav-link text-uppercase fw-light" href="noticias.html"><i class="bi bi-newspaper"></i> Noticias</a>
+                </li>
+                <li class="nav-item ">
+                <a class="nav-link active text-uppercase fw-bold text-bg-light rounded-4 p-2" aria-current="page" href="contactos.html"><i class="bi bi-headset"></i> Contactos</a>
+                </li>
+               
+            </ul>
+            <form class="d-flex" role="search">
+                <input class="form-control me-3 bg-white text-dark " type="search" placeholder="Search" aria-label="Search"/>
+                <button class="btn btn-outline-light btn-sm " type="submit">Search</button>
+            </form>
+            </div>
+        </div>
+    </nav>
+
+    </div>
+
+
+
+<div class="container px-4  text-center mt-5">
+    <h3 class="text-center fw-bold h1 text-uppercase mb-2">Contáctanos</h3>
+        <p class="text-center text-secondary h5 fw-light">Dejanos un mensaje para cualquier consulta de promociones, horas de atencion, compra de productos y mucho más!</p>
+  
+ <!-- formulario-->
+
+
+  <div class="row mt-5">
+
+       <div class="col-md-7 mb-4 ">
+        
+      <form class="needs-validation bg-white border p-4 border-2 rounded-4 text-start" novalidate> 
+   <div class="d-flex justify-content-between align-items-center ">
+        
+        <h4 class="fw-bold  ">Envianos un mensaje</h4>
+ 
+  <button type="button" class="btn  rounded-3 btn-md btn-outline-success " data-bs-toggle="popover" data-bs-title="tiempo de espera aprox." data-bs-content="Tardamos en responder sus mensajes de 1 a 2 días tenganos paciencia!.">
+           <p class=" mb-1  px-1"> <i class="bi bi-patch-question-fill px-1"></i> Info</p> 
+            </button>
+</div>
+    <div class="row gx-5 p-1">
+    
+      <div class="col-md-6 mb-3 ">
+        <label for="nombre" class="form-label">Nombre*</label>
+        <input type="text" class="form-control" id="nombre" placeholder="Ejemplo: Ana Maria harrison" required>
+                  <div class="invalid-feedback">Por favor, ingresa tu nombre.</div>
+
+      </div>
+
+    <div class="col-md-6 mb-3 text-start">
+      <label for="email" class="form-label ">Correo*</label>
+      <input type="email" class="form-control" id="email" placeholder=" Usuario@gmail.com" required>
+                     <div class="invalid-feedback">Por favor, ingresa tu correo.</div>
+    </div>
+
+ </div> 
+
+<div class="container-fluid px-2 gx-0 mb-3 text-start">
+<label for="motivo" class=" form-label">Motivo de consulta*</label>
+    <select class="form-select form-select-sm m-auto p-2" id="motivo" required>
+  <option selected disabled value="">Seleccione una opción</option>
+  <option value="1">Consultar Tratamientos</option>
+  <option value="2">Precios de descuento</option>
+  <option value="3">Promociones</option>
+</select>
+<div class="invalid-feedback">Por favor, seleccione uno de los 3 motivos de consulta.</div>
+</div>
+
+
+
+<div class="mb-3 px-2 text-start">
+  <label  class="form-label" for="mensaje">Mensaje*</label>
+  <textarea class="form-control" id="mensaje" rows="3" required placeholder="escribe tu consulta aquí"></textarea>
+   <div class="invalid-feedback">Por favor, ingresa tu queja.</div>
+
+</div>
+
+<div class="form-check text-start px-5 mb-2">
+  <input class="form-check-input " type="checkbox" value="" id="checkDefault" required>
+  <label class="form-check-label text-secondary" for="checkDefault">
+    Acepto los terminos y condiciones
+  </label>
+   <div class="invalid-feedback">Debes aceptar los términos y condiciones para poderlo enviar.</div>
+</div>
+
+
+
+<div class="text-start">
+    <button class="btn btn-success  mx-2 m-2" type="submit" ><i class="bi bi-send-fill"></i> Enviar Queja</button>
+    <button class=" btn btn-outline-danger  mx-2 m-2 " type="reset"><i class="bi bi-send-fill"></i> Eliminar todo</button>
+</div>
+      </form>
+</div>
+    
+    
+ <!-- botones-->
+
+
+
+    <div class="modal fade" id="staticBackdrop" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="staticBackdropLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="staticBackdropLabel">Modal title</h5>
+        <button type="buttom" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <p>Modal body text goes here.</p>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+        <button type="button" class="btn btn-primary">Save changes</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+ <!-- contenedor de info veterinaria-->
+
+
+
+    <div class="col-md-5 text-center ">
+      <div class="bg-white p-5 border border-2 rounded-4">
+  <div>
+    <h5 class=" text-start h3 fw-bold mb-3">Información de la Veterinaria</h5>
+    <h6 class="mb-4 text-start text-body-secondary ">Si deseas contactarnos directamente o buscarnos en nuestro local, aqui dejamos nuestros datos:</h6>
+    
+    <div class="text-start mb-4">
+    <p class="mt-2"><i class="bi bi-geo-alt-fill  text-danger"></i><strong> Dirección:</strong> Jirón Los Damascos 433 - Lima Perú</p>
+    <p class="mt-2"><i class="bi bi-telephone-fill text-primary"></i><strong> Teléfono:</strong> +51 997 577 479 |  (01) 535 2462</p>
+</div>
+<h4 class="text-start fw-bold mb-3">Horario de atención</h4>
+<div class="border rounded-end-4 overflow-auto mb-4">
+  
+ <!-- tablas veterinaria-->
+
+
+<table class="table table-border table-bordered text-start table-striped p-0 mb-0">
+  <thead>
+    <tr class="table-dark">
+      <th scope="col">Día</th>
+      <th scope="col">Hora</th>
+      <th scope="col">Estado</th>
+      
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td scope="row">Lun-vie</td>
+      <td>09:00 - 21:00</td>
+      <th class="text-success">Abierto</th>
+     
+    </tr>
+    <tr>
+      <td scope="row">Sábado</td>
+      <td>12:00 - 21:00</td>
+      <th class="text-success">Abierto</th>
+      
+    </tr>
+    <tr>
+      <td scope="row">Feriados</td>
+      <td>12:00 - 18:00</td>
+      <th class="text-primary">Horario especial</th>
+      
+    </tr>
+  </tbody>
+</table>
+</div>
+    <div class="imagen  ">
+      <img src="img/nosotros-veterinarios2.jpg" class="img-fluid rounded-2 imgveterinario" alt="veterinarioconmascotas">
+    </div>
+  </div>
+</div>
+    </div>
+
+</div>
+     </div>
+
+
+ <div class="px-5">
+ <img src="img/gatosyperrosbanner.png" class="d-block imagencarrusel w-100  mt-1 img-fluid" alt="gatosyperrospiedepagina">
+</div>
+
+
+    <!-- footer de vetereninaria-->
+     
+<div class="container-fluid">
+<div class=" footer rounded-top-5 px-4 py-3"> 
+    
+<div class="row align-items-center text-center p-3">
+  <div class="col-md-6 text-md-start mb-2 mb-md-0">
+    <p class="m-0 h6 text-white fw-bold">© 2026 Patitas Felices. Todos los derechos reservados.</p></div>
+   <div class=" col-md-6 d-flex flex-column flex-md-row justify-content-end">
+  <a href="https://facebook.com" class="btn m-1 px-3 btn-outline-light"><i class="bi bi-facebook"></i> Facebook</a>
+  <a href="https://instagram.com" class="btn m-1 px-3 btn-outline-light"><i class="bi bi-instagram"></i> Instagram</a>
+<a href="https://x.com" class="btn m-1 px-3  btn-outline-light" ><i class="bi bi-twitter-x"></i> Twitter</a>
+
+</div>
+</div> 
+    
+</div>
+</div>
+
+
+</body>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script> 
+<script>
+  (() => {
+    'use strict';
+    const forms = document.querySelectorAll('.needs-validation');
+    
+    Array.from(forms).forEach(form => {
+      form.addEventListener('submit', event => {
+        if (!form.checkValidity()) {
+          event.preventDefault();
+          event.stopPropagation();
+        }
+        form.classList.add('was-validated');
+
+        
+      }, false);
+    });
+  })();
+
+  
+</script>
+
+<script>
+        //INICIALIZANDO EL POPOVER
+        const popoverTriggerList = document.querySelectorAll('[data-bs-toggle="popover"]')
+        const popoverList = [...popoverTriggerList].map(popoverTriggerEl => new bootstrap.Popover(popoverTriggerEl))
+    </script>
+
+
+</html>

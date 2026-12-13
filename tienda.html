@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tienda - Patitas Felices</title>
+        <link rel="shortcut icon" href="img/gatooo.png" type="image/x-icon">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+    <!-- barra de Navegacion-->
+
+  <div class="container-fluid">
+    <nav class="navbar navbar-expand-lg  p-2 rounded-bottom-5 " data-bs-theme="dark" >
+        <div class="container-fluid">
+            <a class="navbar-brand" href="index.html">
+                <img src="img/logopatitas.png" alt="logo" width="150">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav me-auto mb-2  mb-lg-0">
+                <li class="nav-item ">
+                <a class="nav-link text-uppercase  fw-light"  href="index.html"  ><i class="bi bi-house-door-fill"></i> Inicio</a>
+                </li>
+                <li class="nav-item ">
+                <a class="nav-link text-uppercase fw-light"  href="nosotros.html"><i class="bi bi-people-fill"></i> Nosotros</a>
+                </li>
+                <li class="nav-item ">
+                <a class="nav-link text-uppercase fw-light" href="blog.html"><i class="bi bi-balloon-fill"></i> Blog</a>
+                </li>
+                <li class="nav-item ">
+                <a class="nav-link active text-uppercase fw-bold text-bg-light rounded-4 p-2" aria-current="page" href="tienda.html"><i class="bi bi-bag-plus-fill"></i>  Tienda</a>
+                </li>
+                <li class="nav-item ">
+                <a class="nav-link text-uppercase fw-light" href="noticias.html"><i class="bi bi-newspaper"></i> Noticias</a>
+                </li>
+                <li class="nav-item ">
+                <a class="nav-link text-uppercase fw-light" href="contactos.html"><i class="bi bi-headset"></i> Contactos</a>
+                </li>
+               
+            </ul>
+            <form class="d-flex" role="search">
+                <input class="form-control me-3 bg-white text-dark " type="search" placeholder="Search" aria-label="Search"/>
+                <button class="btn btn-outline-light btn-sm " type="submit">Search</button>
+            </form>
+            </div>
+        </div>
+    </nav>
+
+    </div>
+ <!-- container de tienda-->
+<div class="container px-3 text-center mt-5">
+    <h3 class="text-center fw-bold h1 text-uppercase mb-2">Nuestros productos</h3>
+    <p class="text-center text-secondary h5 fw-light">Los productos que más necesita tu engreido!</p>
+
+    <div class="mb-3 text-center">
+        <a class="btn btn-outline-dark btn-md m-2 " href="contactos.html" role="button"><i class="bi bi-chat-left-dots-fill"></i> Necesitas info? Escribenos.</a>
+    </div>
+ <!-- section tienda 1-->
+    <section id="tabs" class="componente-demo bg-light">
+        <ul class="nav nav-tabs" id="myTab" role="tablist">
+            <li class="nav-item" role="presentation">
+                <button class="nav-link active" id="home-tab" data-bs-toggle="tab" data-bs-target="#tab-home" type="button" role="tab" aria-controls="tab-home" aria-selected="true">Productos para tu mascota</button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link" id="profile-tab" data-bs-toggle="tab" data-bs-target="#tab-profile" type="button" role="tab" aria-controls="tab-profile" aria-selected="false">Consultas presenciales</button>
+            </li>
+        </ul>
+
+        <div class="tab-content border border-top-0 p-4" id="myTabContent">
+            <div class="tab-pane fade show active border-bottom" id="tab-home" role="tabpanel" aria-labelledby="home-tab">
+                <h3>Productos para el pequeño peludito de la casa!</h3>
+                <div class="row">
+                    <div class="col-md-4 mt-4 cartamover">
+                        <div class="card shadow-sm">
+                            <img src="img/crema6a.jpeg" class="card-img-top img-fluid" alt="CREMA6A">
+                            <div class="card-body">
+                                <h5 class="card-title">CREMA 6A</h5>
+                                <p class="card-text">Crema 6A X 15 GR, especialmente formulada para tratar heridas en perros y gatos.</p>
+                                <div class="d-flex justify-content-between align-items-center pt-2">
+                                    <h4 class="pt-1 text-success fw-bold">S/30.00</h4>
+                                    <div>
+                                        <button type="button" class="btn btn-sm btn-success" data-bs-toggle="tooltip" data-bs-placement="top" title="Para gatos y perros">
+                                            <i class="bi bi-info-circle text-white"></i>
+                                        </button>
+                                        <button type="button" class="btn btn-sm btn-outline-success" data-bs-toggle="modal" data-bs-target="#exampleModal">
+                                            ficha
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4 mt-4 cartamover">
+                        <div class="card shadow-sm">
+                            <img src="img/shampooperrors.jpeg" class="card-img-top img-fluid" alt="SHAMPOO">
+                            <div class="card-body">
+                                <h5 class="card-title">SHAMPOO HIPERÁLERGENICO</h5>
+                                <p class="card-text">Shampoo para Perro Hipoalergénico Vetlinex Avena + Glicerina 300 Ml.</p>
+                                <div class="d-flex justify-content-between align-items-center pt-2">
+                                    <h4 class="pt-1 text-success fw-bold">S/23.00</h4>
+                                    <div>
+                                        <button type="button" class="btn btn-sm btn-success" data-bs-toggle="tooltip" data-bs-placement="top" title="¡Solo para perros!">
+                                            <i class="bi bi-info-circle text-white"></i>
+                                        </button>
+                                        <button type="button" class="btn btn-sm btn-outline-success" data-bs-toggle="modal" data-bs-target="#exampleModal2">
+                                            ficha
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4 mt-4 cartamover">
+                        <div class="card shadow-sm">
+                            <img src="img/pipeta.jpeg" class="card-img-top img-fluid" alt="pipeta">
+                            <div class="card-body">
+                                <h5 class="card-title">FIPROLER</h5>
+                                <p class="card-text">Pipeta para Gato Adulto de 3kg-5kg VETLINEX Fripoler Caja 0.8ml.</p>
+                                <div class="d-flex justify-content-between align-items-center pt-2">
+                                    <h4 class="pt-1 text-success fw-bold">S/20.00</h4>
+                                    <div>
+                                        <button type="button" class="btn btn-sm btn-success" data-bs-toggle="tooltip" data-bs-placement="top" title="¡Solo para gatos!">
+                                            <i class="bi bi-info-circle text-white"></i>
+                                        </button>
+                                        <button type="button" class="btn btn-sm btn-outline-success" data-bs-toggle="modal" data-bs-target="#exampleModal3">
+                                            ficha
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            
+    <!-- section tienda 2-->
+
+            <div class="tab-pane fade" id="tab-profile" role="tabpanel" aria-labelledby="profile-tab">
+                <h3>Consultas presenciales para ver el estado de salud de tu peludito!</h3>
+                <div class="row">
+                    <div class="col-md-4 mt-4 cartamover">
+                        <div class="card shadow-sm">
+                            <img src="img//vet5.jpg" class="card-img-top img-fluid" alt="vet5">
+                            <div class="card-body">
+                                <h5 class="card-title">Inyección para prevención</h5>
+                                <p class="card-text">Protección contra enfermedades comunes mediante vacunas y antiparasitarios.</p>
+                                <div class="d-flex justify-content-between align-items-center pt-2">
+                                    <h4 class="pt-1 text-success fw-bold">S/60.00</h4>
+                                    <div>
+                                        <button type="button" class="btn btn-md btn-success" data-bs-toggle="tooltip" data-bs-placement="top" title=" 15-20 minutos.">
+                                            <i class="bi bi-alarm-fill"> Duración</i>
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4 mt-4 cartamover">
+                        <div class="card shadow-sm">
+                            <img src="img/vet7.jpg" class="card-img-top img-fluid" alt="SHAMPOO">
+                            <div class="card-body">
+                                <h5 class="card-title">Examen físico general</h5> <p class="card-text">Chequeo completo de peso, temperatura y estado general de tu mascota.</p>
+                                <div class="d-flex justify-content-between align-items-center pt-2">
+                                    <h4 class="pt-1 text-success fw-bold">S/40.00</h4>
+                                    <div>
+                                        <button type="button" class="btn btn-md btn-success" data-bs-toggle="tooltip" data-bs-placement="top" title=" 20-30 minutos.">
+                                            <i class="bi bi-alarm-fill"> Duración</i>
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4 mt-4 cartamover">
+                        <div class="card shadow-sm">
+                            <img src="img/vet9.webp" class="card-img-top img-fluid" alt="pipeta">
+                            <div class="card-body">
+                                <h5 class="card-title">Diagnóstico clínico</h5>
+                                   <p class="card-text">Evaluación especializada para identificar síntomas y definir el tratamiento adecuado.</p>
+                                <div class="d-flex justify-content-between align-items-center pt-2">
+                                    <h4 class="pt-1 text-success fw-bold">S/100.00</h4>
+                                    <div>
+                                        <button type="button" class="btn btn-md btn-success" data-bs-toggle="tooltip" data-bs-placement="top" title=" 30-45 minutos.">
+                                            <i class="bi bi-alarm-fill"> Duración</i>
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                          </div>
+                </div>
+            </div>
+        </div>
+    </section>
+</div>
+
+<div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title fw-bold"  id="exampleModalLabel">Detalle de producto</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button></div>
+                      <div class="modal-body text-secondary">es un tratamiento dermatológico veterinario con dexametasona, neomicina, bacitracina, griseofulvina y benzocaína, indicado para el manejo de afecciones cutáneas en perros y gatos. Ayuda a reducir la inflamación y aliviar la picazón en la piel.                        </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-outline-secondary " data-bs-dismiss="modal">Cerrar</button>
+                <a type="button" href="contactos.html" class="btn btn-primary">Solicitar pedido</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+<div class="modal fade" id="exampleModal2" tabindex="-1" aria-labelledby="exampleModalLabel2" aria-hidden="true">
+                <div class="modal-dialog modal-dialog-centered ">
+                    <div class="modal-content">
+                        <div class="modal-header ">
+                            <h5 class="modal-title fw-bold"  id="exampleModalLabel2">Detalle de producto</h5>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                        </div>
+                        <div class="modal-body text-secondary">
+                           Shampoo Hipoalergénico es un shampoo con todas las propiedades nutritivas y dermocosméticos del extracto de Avena + Glicerina. El extracto de Avena posee cualidades suavizantes, hidratantes, previniendo así el daño a la capa hidrolipídica de la piel del animal.
+                        </div>
+                        <div class="modal-footer">
+                            <button type="button" class="btn btn-outline-secondary " data-bs-dismiss="modal">Cerrar</button>
+                            <a type="button" href="contactos.html" class="btn btn-primary">Solicitar pedido</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            
+
+<div class="modal fade" id="exampleModal3" tabindex="-1" aria-labelledby="exampleModalLabel3" aria-hidden="true">
+                <div class="modal-dialog modal-dialog-centered ">
+                    <div class="modal-content">
+                        <div class="modal-header ">
+                            <h5 class="modal-title fw-bold"  id="exampleModalLabel3">Detalle de producto</h5>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                        </div>
+                        <div class="modal-body text-secondary">
+Protege a tu gato de pulgas y garrapatas con la pipeta P.I. para gatos de 4-9 kg. Fórmula veterinaria de alta eficacia y seguridad para una protección duradera.                        </div>
+                        <div class="modal-footer">
+                            <button type="button" class="btn btn-outline-secondary " data-bs-dismiss="modal">Cerrar</button>
+                            <a type="button" href="contactos.html" class="btn btn-primary">Solicitar pedido</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+ <div class="px-5">
+ <img src="img/gatosyperrosbanner.png" class="d-block imagencarrusel w-100  mt-1 img-fluid" alt="gatosyperrospiedepagina">
+</div>
+
+    <!-- footer de vetereninaria-->
+
+<div class="container-fluid">
+<div class=" footer rounded-top-5 px-4 py-3"> 
+    
+<div class="row align-items-center text-center p-3">
+  <div class="col-md-6 text-md-start mb-2 mb-md-0">
+    <p class="m-0 h6 text-white fw-bold">© 2026 Patitas Felices. Todos los derechos reservados.</p></div>
+   <div class=" col-md-6 d-flex  flex-column flex-md-row justify-content-end">
+ <a href="https://facebook.com" class="btn m-1 px-3 btn-outline-light"><i class="bi bi-facebook"></i> Facebook</a>
+  <a href="https://instagram.com" class="btn m-1 px-3 btn-outline-light"><i class="bi bi-instagram"></i> Instagram</a>
+<a href="https://x.com" class="btn m-1 px-3  btn-outline-light" ><i class="bi bi-twitter-x"></i> Twitter</a>
+</div>
+</div> 
+    
+</div>
+</div>
+
+
+</body>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script> 
+<script>
+ var tooltipTriggerList = [].slice.call(document.querySelectorAll('[data-bs-toggle="tooltip"]'))
+        var tooltipList = tooltipTriggerList.map(function (tooltipTriggerEl) {
+          return new bootstrap.Tooltip(tooltipTriggerEl)
+        })
+</script>
+</html>
