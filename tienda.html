@@ -294,4 +294,10 @@ Protege a tu gato de pulgas y garrapatas con la pipeta P.I. para gatos de 4-9 kg
           return new bootstrap.Tooltip(tooltipTriggerEl)
         })
 </script>
+<script>
+
+const popoverTriggerList = document.querySelectorAll('[data-bs-toggle="popover"]')
+const popoverList = [...popoverTriggerList].map(popoverTriggerEl => new bootstrap.Popover(popoverTriggerEl))
+</script>
+    
 </html>
